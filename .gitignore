@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+data/*.db
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# GitHub Actions artifacts
+*.log
